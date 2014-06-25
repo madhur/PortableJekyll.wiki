@@ -1,0 +1,22 @@
+How to
+===
+
+`setpath.cmd` file is a sample file, which contains all the content you want to put in the PATH environment variable.
+
+**No line breaks**
+
+Like this:
+> **x:\PortableJekyll-master**\ruby\bin;
+> **x:\PortableJekyll-master**\devkit\bin;
+> **x:\PortableJekyll-master**\git\bin;
+> **x:\PortableJekyll-master**\Python\App;
+> **x:\PortableJekyll-master**\devkit\mingw\bin;
+> **x:\PortableJekyll-master**\curl\bin
+
+And create a new environment variable named `SSL_CERT_FILE`, value:
+
+> **x:\PortableJekyll-master**\curl\bin
+
+_**You need to replace `x:\PortableJekyll-master` with your own PortableJekyll location**_
+
+Then you can run `jekyll server` anywhere you want.
