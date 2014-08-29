@@ -18,4 +18,4 @@ And create a new environment variable named `SSL_CERT_FILE`, value:
 
 The setpath.cmd use the "%~dp0" to represent your current directory, after running it in command line, the setting is ok.
 
-Then you can run `jekyll new myblog` or `jekyll server` anywhere you want.
+Then you can run `jekyll new myblog` or `jekyll serve` anywhere you want.
